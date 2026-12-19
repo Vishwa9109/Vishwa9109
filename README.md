@@ -5,7 +5,7 @@
 
 ---
 
-# Currently Learning:
+## Currently Learning:
 - Python Programming (via University of Michigan - Dr. Chuck!)
 - Git & GitHub
 
