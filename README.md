@@ -1,24 +1,23 @@
-# Hi there, I'm Vishwa 👋
+# Hi there, I'm Vishwa!
 
-🎓 **Class 12 Science Student** | 🖥️ Learning Python & Web Development  
-🧠 Dreaming Big, Working Bigger 🚀  
+🎓 **Class 12 Science Student** | 🖥️ Learning Python & Web Development 
 📬 Reach me at: vishwavaria2009@gmail.com
 
 ---
 
-## 🌱 Currently Learning:
+# Currently Learning:
 - Python Programming (via University of Michigan - Dr. Chuck!)
 - Git & GitHub
 
 ---
 
-## 🧠 Mindset I Live By:
+## Mindset:
 - *“Discipline > Motivation.”*
 - *Even on tough days, I show up — for **me** and for the future I'm building.*
 
 ---
 
-## 🔗 Let's Connect!
+## Let's Connect!
 If you're on a journey like mine — aiming high and learning every day — let’s grow together!  
 Feel free to explore my repositories and drop feedback 🙌
 
