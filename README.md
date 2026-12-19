@@ -1,7 +1,6 @@
 # Hi there, I'm Vishwa 👋
 
-🎓 **Class 11 Science Student** | 🖥️ Learning Python & Web Development  
-🎯 **Future Ivy League MS in CS Aspirant**  
+🎓 **Class 12 Science Student** | 🖥️ Learning Python & Web Development  
 🧠 Dreaming Big, Working Bigger 🚀  
 📬 Reach me at: vishwavaria2009@gmail.com
 
@@ -10,16 +9,6 @@
 ## 🌱 Currently Learning:
 - Python Programming (via University of Michigan - Dr. Chuck!)
 - Git & GitHub
-- Science + Math + Computer Science core subjects (Indian Curriculum)
-
----
-
-## 📌 Goals for 2025–2026:
-- 📚 Maintain a 4.0 GPA in Class 11  
-- 🏫 Build a strong portfolio for top US universities  
-- 💡 Complete at least **3 certifications** this year  
-- 🧩 Create and publish real coding projects on GitHub  
-- 🎓 Get one step closer to Ivy League MS dream
 
 ---
 
